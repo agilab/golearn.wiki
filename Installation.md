@@ -7,15 +7,15 @@ GoLearn is a Go library that's relatively standard apart from a few optional C d
 * GoLearn uses [Gonum's BLAS wrapper](https://github.com/gonum/blas), which requires OpenBLAS or similar to be installed. Follow these [installation instructions](https://github.com/gonum/blas#installation), which are os-specific and may require you to install a C library.
 
 ### Installing GoLearn's internal dependencies
-After installing go and the system dependencies, type 
+Installing go and the system dependencies, type 
 ```bash
-go get -t -u -v github.com/sjwhitworth/golearn
+go get -t -u -v github.com/agilab/golearn
 ```
 
 ### Completing the installation
 Run the following to complete installation.
 ```bash
-cd $GOPATH/src/github.com/sjwhitworth/golearn
+cd $GOPATH/src/github.com/agilab/golearn
 go get -t -u -v ./...
 ```
 
